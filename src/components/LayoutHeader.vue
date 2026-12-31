@@ -5,7 +5,7 @@
     <!-- Logo -->
     <div class="menu-logo">
       <el-icon size="25" style="color: var(--link)"><Box /></el-icon>
-      <span class="menu-logo-text">MirrorHub</span>
+      <span class="menu-logo-text">Admin System</span>
     </div>
 
     <!-- 导航菜单：根据 RBAC 权限动态过滤 -->

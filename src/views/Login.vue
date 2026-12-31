@@ -19,7 +19,7 @@
 
         <!-- 标题行：MirrorHub + 主题切换 + 语言切换 -->
         <div class="panel-title-row">
-          <h3 class="panel-title">MirrorHub</h3>
+          <h3 class="panel-title">Admin System</h3>
           <div class="panel-actions">
             <el-button
               circle
@@ -91,7 +91,7 @@
     <div class="login-visual" aria-hidden="true" />
 
     <!-- 页脚版权信息 -->
-    <footer class="login-footer">{{ t.copyright }}</footer>
+    <footer class="login-footer">例 : {{ t.copyright }}</footer>
   </div>
 </template>
 
@@ -128,7 +128,7 @@ const messages = {
     loginFailed: '登录失败，请稍后再试',
     networkError: '登录失败，网络错误请检查网络连接',
     permissionInitFailed: '权限初始化失败，请联系管理员',
-    copyright: 'Copyright © 2026 MirrorHub。保留所有权利。',
+    copyright: 'Copyright © 2026 AdminSystem。保留所有权利。',
   },
   en: {
     username: 'Username',
@@ -144,7 +144,7 @@ const messages = {
     loginFailed: 'Login failed. Please try again later.',
     networkError: 'Login failed due to a network error. Please check your connection.',
     permissionInitFailed: 'Permission initialization failed. Please contact your administrator.',
-    copyright: 'Copyright © 2026 MirrorHub. All Rights Reserved.',
+    copyright: 'Copyright © 2026 AdminSystem. All Rights Reserved.',
   },
 }
 
