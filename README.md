@@ -1,8 +1,8 @@
 # 一、概述
 
-这个是 后台管理系统(admin system)的前端页面，是通过AI辅助实现的。它与 admin-service 配合使用，可以正常运行。
+这个是 后台管理系统(admin system)的前端页面，它与 admin-service 配合使用，可以正常运行。
 
-技术栈参考 package.json。
+技术栈参考 package.json 文件。
 
 界面如下:
 
